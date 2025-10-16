@@ -1,0 +1,8 @@
+{"cmd": "SET", "key": "mykey", "value": "hello world"}
+{"cmd": "SET", "key": "mykey", "value": "newvalue"}
+{"cmd": "SET", "key": "name", "value": "Samhitha"}
+{"cmd": "SET", "key": "mykey", "value": "hello world"}
+{"cmd": "SET", "key": "mykey", "value": "newvalue"}
+{"cmd": "SET", "key": "name", "value": "Samhitha"}
+{"cmd": "SET", "key": "mykey", "value": "hello world"}
+{"cmd": "SET", "key": "mykey", "value": "newvalue"}
